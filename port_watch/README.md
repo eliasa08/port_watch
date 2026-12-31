@@ -1,4 +1,4 @@
-# 🛡️ port_watch
+# port_watch
 
 A small CLI tool that scans for open ports. I built it to learn Rust and to
 have something of my own instead of just using nmap.
